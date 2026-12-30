@@ -21,6 +21,10 @@ UNIX seit 1987 · macOS · Debian
 
 Fehler gefunden oder eine Idee? Am liebsten als Issue im jeweiligen Projekt.
 
+## Maintenance-Modell
+
+Release-orientiert, nicht kontinuierlich. Jedes Projekt folgt einer dokumentierten Roadmap. Releases erfolgen nach Verfügbarkeit, typischerweise im Abstand von 1 bis 6 Monaten. Sicherheitsrelevante Fehler werden vorrangig behandelt.
+
 ---
 
 # Hi, I'm Paul 👋
@@ -45,3 +49,9 @@ UNIX since 1987 · macOS · Debian
 ## Feedback
 
 Found a bug or have an idea? Please open an issue in the respective project.
+
+
+## Maintenance
+
+All projects published here are actively maintained and follow a roadmap. I develop in my spare time, so updates arrive in batches, and gaps of up to six months are normal. A quiet repository is not an abandoned one. Security-relevant issues get priority.
+
